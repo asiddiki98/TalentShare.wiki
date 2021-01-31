@@ -4,6 +4,7 @@
   * Express.js
   * Node.js
   * Mongoose
+  * AWS
   
  ### Frontend
   * React
