@@ -1,4 +1,4 @@
-# Welcome to the MERN-Project wiki!
+# Welcome to the **TalentShare** wiki!
 
 * [Background and Overview](https://github.com/asiddiki98/MERN-Project/wiki/Background-and-Overview)
 
